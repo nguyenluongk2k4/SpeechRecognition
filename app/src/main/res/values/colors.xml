@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#6200EE</color>
+    <color name="colorPrimaryDark">#3700B3</color>
+    <color name="colorAccent">#03DAC5</color>
+    
+    <!-- Additional colors -->
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+    <color name="semi_black">#80000000</color>
+    <color name="overflow_button_tint">#FFFFFF</color>
+</resources>

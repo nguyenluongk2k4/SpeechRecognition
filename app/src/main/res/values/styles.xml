@@ -1,0 +1,67 @@
+<resources>
+    <!-- Base application theme. -->
+    <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        <!-- Customize your theme here. -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+    </style>
+
+    <!-- Default text style for list items -->
+    <style name="DefaultListItemText1stLine" parent="android:Widget.TextView">
+        <item name="android:textAppearance">?android:textAppearanceMedium</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="android:paddingTop">8dp</item>
+        <item name="android:paddingBottom">8dp</item>
+    </style>
+
+    <style name="CommandLabel" parent="DefaultListItemText1stLine">
+        <item name="android:gravity">end</item>
+        <item name="android:textColor">?android:attr/textColorPrimary</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <style name="CommandLabelActive" parent="CommandLabel">
+        <item name="android:textColor">@color/colorPrimary</item>
+    </style>
+
+    <style name="CommandLabelInActive" parent="CommandLabel">
+        <item name="android:textColor">@color/colorAccent</item>
+    </style>
+
+    <!-- Default card view style -->
+    <style name="DefaultCardView" parent="CardView">
+        <item name="cardCornerRadius">8dp</item>
+        <item name="cardElevation">4dp</item>
+        <item name="android:layout_margin">8dp</item>
+        <item name="cardUseCompatPadding">true</item>
+    </style>
+
+    <!-- Example Activity theme -->
+    <style name="ExampleActivity" parent="AppTheme">
+        <item name="android:windowNoTitle">false</item>
+        <item name="android:windowFullscreen">false</item>
+    </style>
+
+    <!-- Default RecyclerView style -->
+    <style name="DefaultRecyclerView" parent="android:Widget">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:scrollbars">vertical</item>
+        <item name="android:clipToPadding">false</item>
+    </style>
+
+    <!-- Title text style -->
+    <style name="ExampleTitleText" parent="android:Widget.TextView">
+        <item name="android:textAppearance">?android:textAppearanceLarge</item>
+        <item name="android:textColor">?android:attr/textColorPrimary</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+</resources>
